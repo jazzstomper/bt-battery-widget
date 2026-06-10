@@ -1,0 +1,11 @@
+# Compiled binaries (build from source with swiftc / install.sh)
+dualsense-widget
+dualsense-battery
+*.o
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# Local logs
+*.log
